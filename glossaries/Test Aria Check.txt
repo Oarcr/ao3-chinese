@@ -1,6 +1,7 @@
-版本号：1.0.0
+版本号：1.0.1
 维护者：Eosarc
 更新时间：2026-12-02
 
 词条
 Test Character = 测试 角色
+Second Character = 第二 角色
